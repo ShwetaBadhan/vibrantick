@@ -16158,6 +16158,7 @@ button {
 }
 
 .rts-faq-area-inner {
+  margin-bottom: 60px;
   background: linear-gradient(101.07deg, #f8faff 2.25%, #fdf8ff 85.45%);
 }
 .rts-faq-area-inner .title-left-wrapper .title {

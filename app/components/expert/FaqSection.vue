@@ -1,5 +1,5 @@
 <template>
-  <div class="rts-faq-area-inner rts-section-gap engage-expert-faq">
+  <div class="rts-faq-area-inner rts-section-gap engage-expert-faq ">
     <div class="container">
       <div class="row align-items-center">
         <div class="col-lg-6">
